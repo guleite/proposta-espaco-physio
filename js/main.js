@@ -12,6 +12,64 @@
     $('.hero').classList.add('go');
   }));
 
+  /* ---------- scroll reveal ---------- */
+  if (!reduce && 'IntersectionObserver' in window) {
+    const groups = [
+      ['h2', ''],
+      ['.hero-copy > *', ''],
+      ['.breathe-copy > p, .breathe-controls, .breathe-stage', ''],
+      ['.match-head p, .chips .chip, .match-status, .mods .mod', ''],
+      ['.evo-head p, .evo-words, .evo-control, .evo-phase, .evo-note', ''],
+      ['.trial-copy > p, .trial-copy > .btn, .ages .age', ''],
+      ['.trial-photo, .team-photo', 'photo'],
+      ['.plans-head p, .tabs, .panels, .plans-foot', ''],
+      ['.units-copy > p, .unit-list li, .unit-actions, .map', ''],
+      ['.stories-head p, .dial, .dial-nav', ''],
+      ['.team-copy p, .read-list li', ''],
+      ['.final p, .final .btn, .foot-brand, .foot-col', '']
+    ];
+    groups.forEach(([sel, kind]) => $$(sel).forEach(el => {
+      if (el.closest('.form-layer')) return;
+      el.setAttribute('data-reveal', kind);
+    }));
+
+    const settle = el => {
+      // hand the element back to its normal styles once the entrance is over
+      const wait = (parseFloat(el.style.getPropertyValue('--d')) || 0) + 1900;
+      setTimeout(() => { el.removeAttribute('data-reveal'); el.classList.remove('in'); el.style.removeProperty('--d'); }, wait);
+    };
+    const io = new IntersectionObserver(entries => {
+      const batch = entries.filter(e => e.isIntersecting)
+        .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top || a.boundingClientRect.left - b.boundingClientRect.left);
+      batch.forEach((e, i) => {
+        const el = e.target;
+        el.style.setProperty('--d', Math.min(i, 8) * 70 + 'ms');
+        el.classList.add('in');
+        io.unobserve(el);
+        settle(el);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    $$('[data-reveal]').forEach(el => io.observe(el));
+
+    /* parallax on photos + hero ring turning with the scroll */
+    const para = $$('.hero-photo img, .trial-photo img, .team-photo img');
+    const heroRing = $('.hero-ring');
+    let ticking = false;
+    const drift = () => {
+      ticking = false;
+      const vh = window.innerHeight;
+      para.forEach(img => {
+        const r = img.parentElement.getBoundingClientRect();
+        if (r.bottom < -100 || r.top > vh + 100) return;
+        const off = (r.top + r.height / 2 - vh / 2) * -0.07;
+        img.style.setProperty('--py', off.toFixed(1) + 'px');
+      });
+      if (window.scrollY < vh * 1.5) heroRing.style.setProperty('--rr', (window.scrollY * 0.08).toFixed(1) + 'deg');
+    };
+    window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(drift); } }, { passive: true });
+    drift();
+  }
+
   /* ---------- topbar + floating button ---------- */
   const topbar = $('.topbar');
   const waFloat = $('.wa-float');
