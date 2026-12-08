@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espaço Physio | Pilates, Fisioterapia e RPG em Brasília</title>
+<meta name="description" content="Pilates, fisioterapia, RPG, fisioterapia pélvica, osteopatia, acupuntura e massagem em quatro unidades de Brasília: Asa Norte, Asa Sul, Lago Sul e Noroeste. Mais de 40 convênios, desde 2007.">
+<meta name="theme-color" content="#E4532A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23E14C24'/%3E%3Cstop offset='1' stop-color='%23EF9148'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='20' cy='20' r='14' fill='none' stroke='url(%23g)' stroke-width='6' stroke-dasharray='70 18' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- shared gradient for every ring on the page -->
+<svg width="0" height="0" class="defs" aria-hidden="true">
+  <defs>
+    <linearGradient id="gradRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E14C24"/>
+      <stop offset="1" stop-color="#F2A055"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="topbar" id="topo">
+  <a href="#inicio" class="brand" aria-label="Espaço Physio, início">
+    <svg class="brand-ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14"/></svg>
+    <span class="brand-name">Espaço Physio</span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#modalidades">Atendimentos</a>
+    <a href="#evolucao">Como evolui</a>
+    <a href="#convenios">Convênios</a>
+    <a href="#unidades">Unidades</a>
+    <a href="#historias">Pacientes</a>
+  </nav>
+  <button class="btn btn-solid btn-sm js-open-form" type="button">Agendar</button>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menuMobile" aria-label="Abrir menu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="menu-mobile" id="menuMobile" hidden>
+  <a href="#modalidades">Atendimentos</a>
+  <a href="#evolucao">Como evolui</a>
+  <a href="#convenios">Convênios</a>
+  <a href="#unidades">Unidades</a>
+  <a href="#historias">Pacientes</a>
+  <button class="btn btn-solid js-open-form" type="button">Agendar pelo WhatsApp</button>
+</div>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <h1 class="stretch" aria-label="Espaço para o seu corpo voltar a se mover.">
+    <span class="line" aria-hidden="true">Espaço para</span>
+    <span class="line" aria-hidden="true">o seu corpo</span>
+    <span class="line" aria-hidden="true">voltar a se mover.</span>
+  </h1>
+  <div class="hero-copy">
+    <p class="lead">Pilates, fisioterapia, RPG e terapias integrativas em quatro unidades de Brasília. Atendimento particular e por mais de 40 convênios, desde 2007.</p>
+    <div class="hero-actions">
+      <button class="btn btn-solid js-open-form" type="button">Agendar pelo WhatsApp</button>
+      <button class="btn btn-line js-open-form" type="button" data-servico="Pilates" data-motivo="Aula experimental de Pilates">Aula experimental grátis</button>
+    </div>
+    <p class="hero-units">Asa Norte, Asa Sul, Lago Sul e Noroeste. <a href="#unidades">Ver endereços</a></p>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-photo">
+      <img src="assets/img/reformer.jpg" alt="Duas alunas alongando no reformer, em um estúdio de Pilates claro" width="1000" height="667" fetchpriority="high">
+    </div>
+    <svg class="hero-ring" viewBox="0 0 200 200" aria-hidden="true">
+      <circle class="ring-track" cx="100" cy="100" r="94"/>
+      <circle class="ring-draw" cx="100" cy="100" r="94" pathLength="100"/>
+    </svg>
+    <p class="hero-badge"><strong>7</strong> atendimentos em um só lugar</p>
+  </div>
+</section>
+
+<!-- RESPIRE -->
+<section class="breathe" id="respire" aria-labelledby="breatheTitle">
+  <div class="breathe-copy">
+    <h2 id="breatheTitle">Antes de tudo, respire.</h2>
+    <p>No Pilates, todo movimento começa pela respiração. Siga o anel por um minuto: inspire enquanto ele abre e solte o ar devagar enquanto ele fecha.</p>
+    <div class="breathe-controls">
+      <button class="btn btn-solid" type="button" id="breatheBtn" aria-pressed="false">Começar a respirar</button>
+      <p class="breathe-count" id="breatheCount" aria-live="polite">5 ciclos, cerca de 1 minuto</p>
+    </div>
+  </div>
+  <div class="breathe-stage">
+    <svg class="breathe-ring" viewBox="0 0 300 300" aria-hidden="true">
+      <circle class="b-guide" cx="150" cy="150" r="138"/>
+      <circle class="b-guide b-guide-in" cx="150" cy="150" r="70"/>
+      <g class="b-pulse" id="breathePulse">
+        <circle class="b-fill" cx="150" cy="150" r="138"/>
+        <circle class="b-stroke" cx="150" cy="150" r="138"/>
+      </g>
+    </svg>
+    <p class="breathe-word" id="breatheWord" aria-live="polite">Pronto?</p>
+  </div>
+</section>
+
+<!-- MODALIDADES + MATCHER -->
+<section class="match" id="modalidades" aria-labelledby="matchTitle">
+  <div class="match-head">
+    <h2 id="matchTitle">O que te trouxe até aqui?</h2>
+    <p>Toque no que você está sentindo. Destacamos os atendimentos da clínica que costumam ajudar nesse caso.</p>
+  </div>
+
+  <div class="chips" role="group" aria-label="O que você está sentindo">
+    <button type="button" class="chip" data-tag="costas">Dor nas costas</button>
+    <button type="button" class="chip" data-tag="joelho">Dor no joelho</button>
+    <button type="button" class="chip" data-tag="cirurgia">Pós-cirurgia ou lesão</button>
+    <button type="button" class="chip" data-tag="gestacao">Gestação e pós-parto</button>
+    <button type="button" class="chip" data-tag="pelvico">Escape de urina ou prolapso</button>
+    <button type="button" class="chip" data-tag="postura">Postura</button>
+    <button type="button" class="chip" data-tag="estresse">Ansiedade e estresse</button>
+    <button type="button" class="chip" data-tag="sono">Noites mal dormidas</button>
+    <button type="button" class="chip" data-tag="equilibrio">Equilíbrio na terceira idade</button>
+    <button type="button" class="chip" data-tag="sinusite">Sinusite e alergias</button>
+    <button type="button" class="chip" data-tag="maos">Formigamento nas mãos</button>
+    <button type="button" class="chip" data-tag="prevencao">Prevenção e condicionamento</button>
+  </div>
+  <p class="match-status" id="matchStatus" aria-live="polite">Sete atendimentos, uma equipe que conversa entre si.</p>
+
+  <ol class="mods" id="mods">
+    <li class="mod" data-tags="costas postura estresse sono equilibrio prevencao joelho gestacao cirurgia" data-servico="Pilates">
+      <img class="mod-img" src="assets/img/chair.jpg" alt="Aluna fazendo exercício na cadeira de Pilates" loading="lazy" width="667" height="1000">
+      <div class="mod-body">
+        <h3>Pilates</h3>
+        <p>Exercícios em aparelhos e no solo, em turmas reduzidas, para fortalecer, alinhar a postura e ganhar mobilidade. Indicado para reabilitação, adultos e terceira idade.</p>
+      </div>
+      <button class="btn btn-line btn-sm js-open-form" type="button" data-servico="Pilates">Agendar Pilates</button>
+    </li>
+    <li class="mod" data-tags="costas joelho cirurgia equilibrio maos prevencao" data-servico="Fisioterapia">
+      <img class="mod-img" src="assets/img/fisio.jpg" alt="Fisioterapeuta orientando paciente em exercício com faixa elástica" loading="lazy" width="667" height="1000">
+      <div class="mod-body">
+        <h3>Fisioterapia</h3>
+        <p>Avaliação e tratamento de dores, lesões e pós-operatório, com atendimento para crianças, adolescentes, adultos e idosos.</p>
+      </div>
+      <button class="btn btn-line btn-sm js-open-form" type="button" data-servico="Fisioterapia">Agendar fisioterapia</button>
+    </li>
+    <li class="mod" data-tags="costas postura maos" data-servico="RPG">
+      <img class="mod-img" src="assets/img/rpg.jpg" alt="Pessoa em alongamento global sobre o tapete" loading="lazy" width="1400" height="933">
+      <div class="mod-body">
+        <h3>RPG</h3>
+        <p>Reeducação Postural Global: posturas mantidas que alongam cadeias musculares inteiras e corrigem a origem dos desequilíbrios.</p>
+      </div>
+      <button class="btn btn-line btn-sm js-open-form" type="button" data-servico="RPG">Agendar RPG</button>
+    </li>
+    <li class="mod" data-tags="gestacao pelvico" data-servico="Fisioterapia pélvica">
+      <img class="mod-img" src="assets/img/pelvica.jpg" alt="Mãos entrelaçadas em gesto de cuidado" loading="lazy" width="1400" height="933">
+      <div class="mod-body">
+        <h3>Fisioterapia pélvica</h3>
+        <p>Cuidado do assoalho pélvico na gestação, no pós-parto, na incontinência urinária e no prolapso, com privacidade e acolhimento.</p>
+      </div>
+      <button class="btn btn-line btn-sm js-open-form" type="button" data-servico="Fisioterapia pélvica">Agendar pélvica</button>
+    </li>
+    <li class="mod" data-tags="costas postura joelho cirurgia" data-servico="Osteopatia">
+      <img class="mod-img" src="assets/img/osteopatia.jpg" alt="Mãos de terapeuta trabalhando a região lombar" loading="lazy" width="1200" height="1800">
+      <div class="mod-body">
+        <h3>Osteopatia</h3>
+        <p>Técnicas manuais que devolvem mobilidade às articulações e aliviam dores de origem mecânica, olhando o corpo como um todo.</p>
+      </div>
+      <button class="btn btn-line btn-sm js-open-form" type="button" data-servico="Osteopatia">Agendar osteopatia</button>
+    </li>
+    <li class="mod" data-tags="estresse sono sinusite costas" data-servico="Acupuntura">
+      <img class="mod-img" src="assets/img/acupuntura.jpg" alt="Sessão de acupuntura com agulhas finas" loading="lazy" width="1400" height="933">
+      <div class="mod-body">
+        <h3>Acupuntura</h3>
+        <p>Agulhas finas em pontos específicos, aliadas no controle da dor, da ansiedade, da insônia, da sinusite e das alergias.</p>
+      </div>
+      <button class="btn btn-line btn-sm js-open-form" type="button" data-servico="Acupuntura">Agendar acupuntura</button>
+    </li>
+    <li class="mod" data-tags="estresse sono costas" data-servico="Massagem">
+      <img class="mod-img" src="assets/img/massagem.jpg" alt="Massagem terapêutica com óleo nas costas" loading="lazy" width="1400" height="933">
+      <div class="mod-body">
+        <h3>Massagem</h3>
+        <p>Massoterapia para soltar tensões, melhorar a circulação e ajudar o corpo a desacelerar depois de uma semana pesada.</p>
+      </div>
+      <button class="btn btn-line btn-sm js-open-form" type="button" data-servico="Massagem">Agendar massagem</button>
+    </li>
+  </ol>
+</section>
+
+<!-- EVOLUCAO -->
+<section class="evo" id="evolucao" aria-labelledby="evoTitle">
+  <div class="evo-head">
+    <h2 id="evoTitle">Menos dor. Mais movimento.</h2>
+    <p>Arraste a linha e veja como costuma ser o caminho nos primeiros 60 dias de tratamento.</p>
+  </div>
+
+  <div class="evo-words" aria-hidden="true">
+    <span class="w-dor" id="wDor">dor</span>
+    <span class="w-mov" id="wMov">movimento</span>
+  </div>
+
+  <div class="evo-control">
+    <label for="evoRange" class="evo-day"><span id="evoDay">Dia 1</span> de 60</label>
+    <input type="range" id="evoRange" min="1" max="60" value="1" step="1" aria-describedby="evoText">
+    <div class="evo-ticks" aria-hidden="true"><span>Dia 1</span><span>Dia 15</span><span>Dia 30</span><span>Dia 45</span><span>Dia 60</span></div>
+  </div>
+
+  <div class="evo-phase" id="evoText" aria-live="polite">
+    <h3 id="evoPhase">Avaliação e primeiros alívios</h3>
+    <p id="evoDesc">Conhecemos sua história, avaliamos postura e movimento e definimos metas juntos. As primeiras sessões já trabalham o alívio.</p>
+  </div>
+  <p class="evo-note">Cada corpo tem seu tempo. O plano e as metas são definidos na avaliação inicial com o seu fisioterapeuta.</p>
+</section>
+
+<!-- EXPERIMENTAL + IDADES -->
+<section class="trial" id="experimental" aria-labelledby="trialTitle">
+  <figure class="trial-photo">
+    <img src="assets/img/trx.jpg" alt="Aluna treinando em aparelho de suspensão em estúdio iluminado" loading="lazy" width="1400" height="1750">
+  </figure>
+  <div class="trial-copy">
+    <h2 id="trialTitle">A primeira aula de Pilates é por nossa conta.</h2>
+    <p>Conheça o método, os aparelhos e os instrutores antes de decidir. A aula experimental é gratuita em todas as unidades.</p>
+    <button class="btn btn-solid js-open-form" type="button" data-servico="Pilates" data-motivo="Aula experimental de Pilates">Quero minha aula experimental</button>
+
+    <div class="ages">
+      <article class="age">
+        <img src="assets/img/crianca.jpg" alt="Criança sentada em uma bola de exercício" loading="lazy" width="750" height="1000">
+        <h3>Crianças e adolescentes</h3>
+        <p>Condições ortopédicas e neurológicas, postura na fase de crescimento.</p>
+      </article>
+      <article class="age">
+        <img src="assets/img/fisio.jpg" alt="" loading="lazy" width="667" height="1000">
+        <h3>Adultos</h3>
+        <p>Dor crônica, lesões, pós-operatório, estresse e postura de quem passa o dia sentado.</p>
+      </article>
+      <article class="age">
+        <img src="assets/img/idosos.jpg" alt="Casal de idosos sorrindo durante exercício com halteres" loading="lazy" width="666" height="1000">
+        <h3>Terceira idade</h3>
+        <p>Mobilidade, equilíbrio e força, com instrutores preparados para essa fase.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CONVENIOS -->
+<section class="plans" id="convenios" aria-labelledby="plansTitle">
+  <div class="plans-head">
+    <h2 id="plansTitle">Seu convênio provavelmente está aqui.</h2>
+    <p>Em Brasília, muita gente é servidor. Por isso atendemos planos dos tribunais, do Legislativo e de dezenas de órgãos e estatais, além dos principais planos de saúde e dos benefícios Wellhub e TotalPass.</p>
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="Grupos de convênios">
+    <button role="tab" class="tab" id="tab-jud" aria-controls="pan-jud" aria-selected="true">Judiciário</button>
+    <button role="tab" class="tab" id="tab-gov" aria-controls="pan-gov" aria-selected="false" tabindex="-1">Governo e Legislativo</button>
+    <button role="tab" class="tab" id="tab-est" aria-controls="pan-est" aria-selected="false" tabindex="-1">Estatais e associações</button>
+    <button role="tab" class="tab" id="tab-pla" aria-controls="pan-pla" aria-selected="false" tabindex="-1">Planos de saúde</button>
+    <button role="tab" class="tab" id="tab-bem" aria-controls="pan-bem" aria-selected="false" tabindex="-1">Bem-estar</button>
+  </div>
+
+  <div class="panels">
+    <ul class="plan-list" role="tabpanel" id="pan-jud" aria-labelledby="tab-jud">
+      <li>STF</li><li>STJ</li><li>STM</li><li>TST</li><li>TRF</li><li>TRE</li><li>TRT</li><li>TJDFT</li><li>Justiça Federal</li><li>PLAS/JMU</li>
+    </ul>
+    <ul class="plan-list" role="tabpanel" id="pan-gov" aria-labelledby="tab-gov" hidden>
+      <li>Câmara dos Deputados</li><li>SIS Senado</li><li>GDF-INAS</li><li>Polícia Federal</li><li>Corpo de Bombeiros</li><li>FUSEx</li><li>Banco Central</li><li>Serpro</li><li>Conab</li><li>Casembrapa</li>
+    </ul>
+    <ul class="plan-list" role="tabpanel" id="pan-est" aria-labelledby="tab-est" hidden>
+      <li>Cassi</li><li>Saúde Caixa</li><li>Saúde Petrobras</li><li>Postal Saúde</li><li>Real Grandeza</li><li>Fascal</li><li>Fapes</li><li>Proasa</li><li>Eletrobras</li><li>Embratel</li><li>Assefaz</li><li>AFEB</li><li>Affego</li><li>Anafe Saúde</li><li>Unafisco</li><li>CNTI</li><li>Casec</li><li>Plan Assiste</li>
+    </ul>
+    <ul class="plan-list" role="tabpanel" id="pan-pla" aria-labelledby="tab-pla" hidden>
+      <li>Unimed</li><li>GEAP</li><li>Care Plus</li><li>Omint</li><li>NotreDame</li><li>MedSênior</li><li>E-Vida</li><li>Life Empresarial</li><li>Gravia</li><li>Camed</li>
+    </ul>
+    <ul class="plan-list" role="tabpanel" id="pan-bem" aria-labelledby="tab-bem" hidden>
+      <li>Wellhub</li><li>TotalPass</li>
+    </ul>
+  </div>
+  <div class="plans-foot">
+    <p>Não achou o seu? A lista muda com frequência. Confirme a cobertura com a recepção.</p>
+    <button class="btn btn-line js-open-form" type="button" data-pagamento="Convênio">Confirmar meu convênio</button>
+  </div>
+</section>
+
+<!-- UNIDADES -->
+<section class="units" id="unidades" aria-labelledby="unitsTitle">
+  <div class="units-copy">
+    <h2 id="unitsTitle">Quatro endereços no Plano Piloto e no Lago.</h2>
+    <p>Escolha a unidade mais perto da sua casa ou do trabalho. Todas atendem por convênio e particular.</p>
+    <ul class="unit-list" id="unitList">
+      <li><button type="button" class="unit" data-unit="noroeste" aria-pressed="false"><strong>Noroeste</strong><span>Bloco C, lojas 8 e 9</span></button></li>
+      <li><button type="button" class="unit" data-unit="norte" aria-pressed="true"><strong>Asa Norte</strong><span>CLN 316, Bloco A</span></button></li>
+      <li><button type="button" class="unit" data-unit="sul" aria-pressed="false"><strong>Asa Sul</strong><span>201 Sul, Bloco C, loja 19</span></button></li>
+      <li><button type="button" class="unit" data-unit="lago" aria-pressed="false"><strong>Lago Sul</strong><span>QI 09, Bloco A, Conjunto 1, salas 104 e 105</span></button></li>
+    </ul>
+    <div class="unit-actions">
+      <a class="btn btn-solid" id="unitRoute" href="https://g.co/kgs/CUgWDJ" target="_blank" rel="noopener">Como chegar na Asa Norte</a>
+      <button class="btn btn-line js-open-form" type="button" id="unitBook" data-unidade="Asa Norte">Agendar nesta unidade</button>
+    </div>
+  </div>
+
+  <figure class="map" aria-label="Mapa ilustrativo de Brasília com as quatro unidades">
+    <svg viewBox="0 0 600 520" role="img" aria-labelledby="mapTitle">
+      <title id="mapTitle">Mapa ilustrativo do Plano Piloto com as unidades Noroeste, Asa Norte, Asa Sul e Lago Sul</title>
+      <path class="lake" d="M430 0 C392 70 384 140 420 196 C446 236 470 252 452 292 C430 340 392 380 380 430 C372 470 380 500 392 520 L600 520 L600 0 Z"/>
+      <path class="land" d="M600 380 C540 380 500 420 470 520 L600 520 Z"/>
+      <path class="road road-main" d="M372 36 C238 150 238 350 372 474"/>
+      <path class="road road-axis" d="M70 262 L446 262"/>
+      <path class="road road-thin" d="M200 70 C230 120 250 180 262 232"/>
+      <g class="map-label" aria-hidden="true">
+        <text x="520" y="150">Lago Paranoá</text>
+        <text x="74" y="250">Eixo Monumental</text>
+      </g>
+      <g class="pin" data-unit="noroeste" transform="translate(206 118)"><circle class="pin-pulse" r="12"/><circle class="pin-dot" r="9"/><text x="0" y="-22">Noroeste</text></g>
+      <g class="pin" data-unit="norte" transform="translate(296 168)"><circle class="pin-pulse" r="12"/><circle class="pin-dot" r="9"/><text x="0" y="-22">Asa Norte</text></g>
+      <g class="pin" data-unit="sul" transform="translate(296 352)"><circle class="pin-pulse" r="12"/><circle class="pin-dot" r="9"/><text x="0" y="34">Asa Sul</text></g>
+      <g class="pin" data-unit="lago" transform="translate(520 440)"><circle class="pin-pulse" r="12"/><circle class="pin-dot" r="9"/><text x="0" y="-22">Lago Sul</text></g>
+    </svg>
+    <figcaption>Mapa ilustrativo, fora de escala.</figcaption>
+  </figure>
+</section>
+
+<!-- HISTORIAS -->
+<section class="stories" id="historias" aria-labelledby="storiesTitle">
+  <div class="stories-head">
+    <h2 id="storiesTitle">Tem paciente com a gente desde 2007.</h2>
+    <p>Resumo do que pacientes contaram nas avaliações do Google. Toque em um nome no anel.</p>
+  </div>
+  <div class="dial" id="dial">
+    <div class="dial-orbit" id="dialOrbit">
+      <svg class="dial-ring" viewBox="0 0 400 400" aria-hidden="true">
+        <circle cx="200" cy="200" r="170"/>
+      </svg>
+      <div class="dial-track" id="dialTrack"></div>
+    </div>
+    <div class="dial-center" aria-live="polite">
+      <p class="dial-when" id="dialWhen"></p>
+      <p class="dial-text" id="dialText"></p>
+      <p class="dial-name" id="dialName"></p>
+    </div>
+    <p class="dial-text-m" id="dialTextM" aria-hidden="true"></p>
+  </div>
+  <div class="dial-nav">
+    <button type="button" class="round-btn" id="dialPrev" aria-label="Paciente anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="round-btn" id="dialNext" aria-label="Próximo paciente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</section>
+
+<!-- EQUIPE -->
+<section class="team" id="equipe" aria-labelledby="teamTitle">
+  <figure class="team-photo">
+    <img src="assets/img/team.jpg" alt="Equipe da Espaço Physio reunida no estúdio, com camisetas da clínica" loading="lazy" width="1327" height="885">
+  </figure>
+  <div class="team-copy">
+    <h2 id="teamTitle">Uma equipe que lembra do seu nome.</h2>
+    <p>Fisioterapeutas e instrutores com formação em reabilitação, Pilates, RPG e saúde da mulher. Quando o seu caso pede mais de um olhar, eles conversam entre si e ajustam o plano juntos.</p>
+    <p class="team-tag">#TeamEspacoPhysio</p>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="reads" id="leituras" aria-labelledby="readsTitle">
+  <h2 id="readsTitle">Para ler entre uma sessão e outra</h2>
+  <ul class="read-list">
+    <li><a href="https://www.espacophysio.com/blogs" target="_blank" rel="noopener"><span class="read-topic">Coluna</span><span class="read-title">Soluções eficazes para aliviar dores na lombar</span></a></li>
+    <li><a href="https://www.espacophysio.com/blogs" target="_blank" rel="noopener"><span class="read-topic">Saúde da mulher</span><span class="read-title">Fisioterapia pélvica para gestantes</span></a></li>
+    <li><a href="https://www.espacophysio.com/blogs" target="_blank" rel="noopener"><span class="read-topic">Mente</span><span class="read-title">Pilates e saúde mental: menos ansiedade e estresse com movimento</span></a></li>
+    <li><a href="https://www.espacophysio.com/blogs" target="_blank" rel="noopener"><span class="read-topic">Sono</span><span class="read-title">O poder da acupuntura contra as noites em claro</span></a></li>
+  </ul>
+</section>
+
+<!-- CTA -->
+<section class="final" aria-labelledby="finalTitle">
+  <svg class="final-ring" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92"/></svg>
+  <h2 id="finalTitle" class="stretch-hover">Seu próximo passo cabe em uma mensagem.</h2>
+  <p>Responda cinco perguntas rápidas e a recepção já recebe tudo pronto no WhatsApp.</p>
+  <button class="btn btn-solid btn-lg js-open-form" type="button">Começar agora</button>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="foot-brand">
+    <a href="#inicio" class="brand" aria-label="Espaço Physio, voltar ao início">
+      <svg class="brand-ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14"/></svg>
+      <span class="brand-name">Espaço Physio</span>
+    </a>
+    <p>Pilates, fisioterapia e RPG em Brasília desde 2007.</p>
+  </div>
+  <div class="foot-col">
+    <h3>Unidades</h3>
+    <ul>
+      <li><a href="https://g.co/kgs/SqVvUY" target="_blank" rel="noopener">Noroeste</a></li>
+      <li><a href="https://g.co/kgs/CUgWDJ" target="_blank" rel="noopener">Asa Norte</a></li>
+      <li><a href="https://g.co/kgs/cGfdcv" target="_blank" rel="noopener">Asa Sul</a></li>
+      <li><a href="https://g.co/kgs/SWptKA" target="_blank" rel="noopener">Lago Sul</a></li>
+    </ul>
+  </div>
+  <div class="foot-col">
+    <h3>Contato</h3>
+    <ul>
+      <li><button type="button" class="link js-open-form">WhatsApp (61) 3965-5552</button></li>
+      <li><a href="https://www.instagram.com/espacophysiobr/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.espacophysio.com/blogs" target="_blank" rel="noopener">Blog</a></li>
+    </ul>
+  </div>
+  <p class="foot-note">© 2026 Espaço Physio. Proposta de site desenvolvida pela Concept Agência.</p>
+</footer>
+
+<button class="wa-float js-open-form" type="button" aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg>
+  <span>Agendar</span>
+</button>
+
+<!-- QUALIFYING FORM -->
+<div class="form-layer" id="formLayer" hidden>
+  <div class="form-shell" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+    <div class="form-top">
+      <span class="brand brand-small"><svg class="brand-ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14"/></svg><span class="brand-name">Espaço Physio</span></span>
+      <p class="form-step" id="formStep" aria-live="polite">Passo 1 de 6</p>
+      <button type="button" class="form-close" id="formClose" aria-label="Fechar formulário"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="form-progress" aria-hidden="true"><span id="formBar"></span></div>
+
+    <form id="leadForm" novalidate>
+      <h2 class="visually-hidden" id="formTitle">Agendamento pelo WhatsApp</h2>
+
+      <fieldset class="q" data-step="1" data-key="servico">
+        <legend>Qual atendimento você procura?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="servico" value="Pilates"><span>Pilates</span></label>
+          <label class="opt"><input type="radio" name="servico" value="Fisioterapia"><span>Fisioterapia</span></label>
+          <label class="opt"><input type="radio" name="servico" value="RPG"><span>RPG</span></label>
+          <label class="opt"><input type="radio" name="servico" value="Fisioterapia pélvica"><span>Fisioterapia pélvica</span></label>
+          <label class="opt"><input type="radio" name="servico" value="Osteopatia"><span>Osteopatia</span></label>
+          <label class="opt"><input type="radio" name="servico" value="Acupuntura"><span>Acupuntura</span></label>
+          <label class="opt"><input type="radio" name="servico" value="Massagem"><span>Massagem</span></label>
+          <label class="opt"><input type="radio" name="servico" value="Ainda não sei, quero orientação"><span>Ainda não sei, quero orientação</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="q" data-step="2" data-key="motivo" hidden>
+        <legend>O que te trouxe até aqui?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="motivo" value="Dor ou desconforto"><span>Dor ou desconforto</span></label>
+          <label class="opt"><input type="radio" name="motivo" value="Recuperação de lesão ou cirurgia"><span>Recuperação de lesão ou cirurgia</span></label>
+          <label class="opt"><input type="radio" name="motivo" value="Gestação ou pós-parto"><span>Gestação ou pós-parto</span></label>
+          <label class="opt"><input type="radio" name="motivo" value="Postura"><span>Postura</span></label>
+          <label class="opt"><input type="radio" name="motivo" value="Estresse, ansiedade ou sono"><span>Estresse, ansiedade ou sono</span></label>
+          <label class="opt"><input type="radio" name="motivo" value="Prevenção e condicionamento"><span>Prevenção e condicionamento</span></label>
+          <label class="opt"><input type="radio" name="motivo" value="Aula experimental de Pilates"><span>Aula experimental de Pilates</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="q" data-step="3" data-key="unidade" hidden>
+        <legend>Qual unidade fica melhor para você?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="unidade" value="Asa Norte"><span>Asa Norte</span></label>
+          <label class="opt"><input type="radio" name="unidade" value="Asa Sul"><span>Asa Sul</span></label>
+          <label class="opt"><input type="radio" name="unidade" value="Lago Sul"><span>Lago Sul</span></label>
+          <label class="opt"><input type="radio" name="unidade" value="Noroeste"><span>Noroeste</span></label>
+          <label class="opt"><input type="radio" name="unidade" value="A mais próxima de mim"><span>Tanto faz, a mais próxima</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="q" data-step="4" data-key="pagamento" hidden>
+        <legend>Como prefere ser atendido?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="pagamento" value="Convênio"><span>Pelo convênio</span></label>
+          <label class="opt"><input type="radio" name="pagamento" value="Particular"><span>Particular</span></label>
+          <label class="opt"><input type="radio" name="pagamento" value="Wellhub ou TotalPass"><span>Wellhub ou TotalPass</span></label>
+        </div>
+        <div class="field field-plan" id="planField" hidden>
+          <label for="planName">Qual é o seu convênio?</label>
+          <input type="text" id="planName" name="convenio" list="planOptions" placeholder="Ex.: GEAP, Cassi, Saúde Caixa" autocomplete="off">
+          <datalist id="planOptions"></datalist>
+          <button type="button" class="btn btn-solid" data-next>Continuar</button>
+        </div>
+      </fieldset>
+
+      <fieldset class="q" data-step="5" data-key="periodo" hidden>
+        <legend>Qual período encaixa na sua rotina?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="periodo" value="Manhã"><span>Manhã</span></label>
+          <label class="opt"><input type="radio" name="periodo" value="Tarde"><span>Tarde</span></label>
+          <label class="opt"><input type="radio" name="periodo" value="Noite"><span>Noite</span></label>
+          <label class="opt"><input type="radio" name="periodo" value="Qualquer horário"><span>Qualquer horário</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="q" data-step="6" data-key="contato" hidden>
+        <legend>Por último, como chamamos você?</legend>
+        <div class="field">
+          <label for="fName">Seu nome</label>
+          <input type="text" id="fName" name="nome" autocomplete="name" required>
+          <p class="err" id="errName" hidden>Digite seu nome para a recepção saber com quem fala.</p>
+        </div>
+        <div class="field">
+          <label for="fPhone">Seu WhatsApp com DDD</label>
+          <input type="tel" id="fPhone" name="telefone" autocomplete="tel" inputmode="numeric" placeholder="(61) 90000-0000" required>
+          <p class="err" id="errPhone" hidden>Digite um número com DDD, por exemplo (61) 99876-5432.</p>
+        </div>
+        <div class="field">
+          <label for="fNote">Quer contar mais alguma coisa? <span class="opt-tag">(opcional)</span></label>
+          <textarea id="fNote" name="obs" rows="2"></textarea>
+        </div>
+        <button type="submit" class="btn btn-solid btn-lg">Enviar para o WhatsApp</button>
+      </fieldset>
+
+      <div class="done" id="formDone" hidden tabindex="-1">
+        <svg class="done-check" viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="dc-ring" cx="60" cy="60" r="52" pathLength="100"/>
+          <path class="dc-tick" d="M38 62 L53 77 L83 45" pathLength="100"/>
+        </svg>
+        <h2 class="done-title">Tudo certo, <span id="doneName"></span>!</h2>
+        <p class="done-text">Abrimos o WhatsApp com sua mensagem pronta. Se a janela não abriu, toque no botão abaixo.</p>
+        <dl class="done-sum" id="doneSum"></dl>
+        <div class="done-actions">
+          <a class="btn btn-solid btn-lg" id="waAgain" href="#" target="_blank" rel="noopener">Abrir o WhatsApp de novo</a>
+          <button type="button" class="btn btn-line btn-lg" id="formRestart">Refazer formulário</button>
+        </div>
+      </div>
+    </form>
+
+    <div class="form-foot" id="formFoot">
+      <button type="button" class="link" id="formBack" hidden>Voltar</button>
+      <p class="form-hint">Dica: use as teclas 1 a 8 para escolher.</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
