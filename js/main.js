@@ -6,11 +6,8 @@
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const lerp = (a, b, t) => a + (b - a) * t;
 
-  /* ---------- load moment: headline stretches, ring draws ---------- */
-  requestAnimationFrame(() => requestAnimationFrame(() => {
-    $('.hero h1').classList.add('go');
-    $('.hero').classList.add('go');
-  }));
+  /* ---------- load moment: hero ring draws ---------- */
+  requestAnimationFrame(() => requestAnimationFrame(() => $('.hero').classList.add('go')));
 
   /* ---------- scroll reveal ---------- */
   if (!reduce && 'IntersectionObserver' in window) {
